@@ -6,7 +6,7 @@
 
 **_A collection of sourced documentation to provide a quick read on how Hyperspace works._**
 
-**_Thanks to Nebulous Labs, the Sia community, the maintainers of SiaWiki.Tech, @Fornax, @RBZL, and any others who have contributed to the documentation of Sia over the years. This information is crucial in understanding the Sia network, and subsequently Hyperspace._**
+**_Thanks to David Vorick @Taek, Nebulous Labs, the Sia community, @Hakkane, the maintainers of SiaWiki.Tech, @Fornax, @RBZL, and any others who have contributed to the documentation of Sia over the years. This information is crucial in understanding the Sia network, and subsequently Hyperspace._**
 
 **_[SiaWiki.Tech](https://siawiki.tech/index) Donation Address_**
 ```
