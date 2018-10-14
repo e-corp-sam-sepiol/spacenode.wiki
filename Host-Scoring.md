@@ -38,8 +38,31 @@ You should set pricing to take advantage of your excess resources. For example, 
 A host puts up collateral for each contract as a guarantee that they will complete the contract with the renter's data intact at the end. If the host does not successfully complete the contract, either by losing the renter's data or by not maintaining a target uptime, the host will lose the collateral they posted and it will be burned.
 > Sourced from https://siawiki.tech/host/scoring_system
 
-## Host Age
+## Version Adjustment
+Running an older version of the Hyperspace client will result in a lower score. Newer versions will have bug fixes, scaling improvements, and performance improvements. This was implemented to encourage hosts to stay up to date on their installations.
 
+## Storage Remaining
+Early in Sia's development, there was a problem with renters forming contracts with hosts that were low on space. This caused renters to form contracts but ultimately not be able to store data. Below 4 TB, hosts are penalized for having less space available (not total space - only free space).
+
+Exact penalties for available space are:
+
+| Storage Remaining <= | Score Multiplier | % Reduction in Score |
+|:--------------------:|:----------------:|:--------------------:|
+|         4 TB         |        0.5       |         -50%         |
+|         3 TB         |       0.25       |         -75%         |
+|         2 TB         |       0.125      |        -87.5%        |
+|        1.6 TB        |      0.0625      |        -93.75%       |
+|        800 GB        |      0.03125     |       -96.875%       |
+|        400 GB        |     0.015625     |       -98.4375%      |
+|        300 GB        |     0.0078125    |      -99.21875%      |
+|        200 GB        |    0.00390625    |      -99.609375%     |
+|        100 GB        |    0.001953125   |     -99.8046875%     |
+|         60 GB        |   0.0009765625   |     -99.90234375%    |
+|         40 GB        |   0.00048828125  |    -99.951171875%    |
+|         20 GB        |  0.000244140625  |    -99.9755859375%   |
+> Sourced from https://siawiki.tech/host/scoring_system
+
+## Host Age
 The longer a host has been around, the higher it's rank, as it's considered more trustworthy. New hosts are penalized as a result, but the penalty reduces relatively quickly. The penalty is calculated from the first date (block) the host announced itself.
 
 Exact penalties for host age are:
