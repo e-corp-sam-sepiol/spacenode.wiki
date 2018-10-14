@@ -2,7 +2,6 @@
   <img src="https://hspace.app/assets/front_page_key_image-5a470a8b8457728d34904f3f99f0f28f43e254ceed9743f73566bd2a52df3da5.png" width="300" height="300" />
 </p>
 
-# Hyperspace Wiki
 **_A collection of information that describes how Hyperspace works_**
 > This information is sourced from https://siawiki.tech/
 
