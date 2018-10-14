@@ -1,5 +1,5 @@
 # Host Scoring
-Scoring hosts is a very important part of the Sia Network. Every host receives a score based on their participation. Hosts are ranked based on this score, so having a better score will allow you to receive more contracts than other hosts.
+Every host receives a score based on their participation. Hosts are ranked based on this score, so having a better score will allow you to receive more contracts than other hosts.
 
 Score multipliers are applied based on various criteria. The higher the score, the better ranked a host is. Therefore, the higher the multiplier, the better (generally the highest multiplier is 1.0, though some criteria go higher).
 > Sourced from https://siawiki.tech/host/scoring_system
