@@ -27,7 +27,7 @@ The blockchain is secured by the Proof of Work algorithm Blake2b, being miners r
   <img src="https://hspace.app/assets/space_cash_icon_future-c88a82d4edba1e9b81cf0e0b0aab67aeb7040c1fa71be24a09bc7e3a5013335f.png" width="200" height="200" />
 </p>
 
-### Features
+## Features
 * **_Low Cost_** - Hyperspace is the AirBnB for hard drive space. People all over the world who have extra hard drive space lying around can rent it out and earn Space Cash by being storage hosts. People looking for a place to store their data can easily upload it to the cloud through the Hyperspace app for a fraction of the price of traditional storage providers.
 * **_Fast Transfers_** - Hosts on the Hyperspace Cloud Storage network are distributed all over the world. When you download a file through the Hyperspace app, you grab different pieces of the file from different hosts simultaneously, much like BitTorrent. This allows for blazingly fast transfer speeds.
 * **_Privacy_** - All files stored on the Hyperspace Cloud Storage network are end-to-end encrypted. That means nobody, not even the hosts, can read the content unless you share your private key with them.
