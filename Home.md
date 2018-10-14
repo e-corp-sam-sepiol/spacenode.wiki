@@ -6,6 +6,8 @@
 
 **_A collection of sourced documentation to provide a quick read on how Hyperspace works._**
 
+**_Thanks to Nebulous Labs, @Fornax, @RBZL, and any others who have contributed to the documentation of Sia over the years. This information is crucial in understanding the Sia network, and subsequently Hyperspace._**
+
 ----------------------------------
 
 |              Wiki              |
