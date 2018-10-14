@@ -1,8 +1,18 @@
 # Spacenode Wiki
 
-A collection of sourced documentation for Hyperspace.
-
-<p align="center">
-  <img src="https://hspace.app/assets/space_cash_key_image-0ce6fe954a832632558d2e1d77047c5d3fca356ee6ef074a27a4cf56c47212bf.png" width="300" height="300" />
+<p align="left">
+  <img src="https://hspace.app/assets/space_cash_key_image-0ce6fe954a832632558d2e1d77047c5d3fca356ee6ef074a27a4cf56c47212bf.png" height="300" />
 </p>
+
+**_A collection of sourced documentation for Hyperspace._**
+
+----------------------------------
+
+|              Wiki              |
+|:------------------------------:|
+|       [What is Hyperspace?](https://github.com/e-corp-sam-sepiol/spacenode/wiki/What-is-Hyperspace%3F)      |
+| [Introduction to File Contracts](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Introduction-to-File-Contracts) |
+|            [Contracts](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Contracts)           |
+
+
 
