@@ -13,5 +13,5 @@ The daemon is composed of modules, and each modules provides a set of primary fu
 
 Most of the modules have persistent data - files that need to be saved and loaded every time the daemon is restarted. The daemon itself will use whatever directory it is run from to create the persistent files. To move the daemon from one directory to another, you only need to copy or move the folder to the desired location. The files are cross platform, and can be copied even between operating systems. 
 
-**Note that you should not run two daemons at the same time from the same persist data, including persist data that has been copied to new machines.** You should also try to avoid using old persist data to run a daemon. If your machine crashes, you should use the recovery tools provided by the CLI and UI instead of just copying in old persist data.
+**Note that you should not run two daemons at the same time from the same persist data, including persist data that has been copied to new machines.** You should also try to avoid using old persist data to run a daemon. If your machine crashes, you should use the recovery tools provided by the `CLI` and `UI` instead of just copying in old persist data.
 > Sourced from https://siawiki.tech/daemon
