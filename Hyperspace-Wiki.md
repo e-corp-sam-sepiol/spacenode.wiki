@@ -9,10 +9,6 @@
 ## What is Hyperspace?
 Hyperspace is a fork of Sia, a network of decentralized storage created by Nebulous Labs. Using a peer-to-peer decentralized network, it creates a marketplace of cloud storage where some users act as hosts that offer free space in their disks and other users act as renters that pay for using that storage space. 
 
-<p align="center">
-  <img src="https://hspace.app/assets/space_cash_key_image-0ce6fe954a832632558d2e1d77047c5d3fca356ee6ef074a27a4cf56c47212bf.png" width="300" height="300" />
-</p>
-
 * **_SpaceCash_** - Space Cash is the fuel that powers the Hyperspace Cloud Storage network. Hosts earn Space Cash by renting out storage space and renters on the storage network pay Space Cash to hosts.
 * **_How to Mine_** - Miners using specialized ASIC hardware for the Blake2b hashing algorithm can mine newly minted Space Cash at a number of pools: [Space Cash Mining Pools](https://hspace.app/mining)
 * **_Development Fund_** - 90% of all newly minted Space Cash will go to the miners. The remaining 10% will go to the Hyperspace team. The Hyperspace team will use these tokens for funding of work related to the development of the project, such as software development, infrastructure, and awareness.
