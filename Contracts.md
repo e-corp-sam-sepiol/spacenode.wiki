@@ -30,7 +30,7 @@ Contracts are a separate type of transaction on the blockchain. This is an examp
   ID               5c113e28dc4b8304618c7614ea7094927cd2c4b740e953abae2970fdf38cc808
   File Size        0 bytes
   File Merkle Root 0000000000000000000000000000000000000000000000000000000000000000
-  Payout           13.27 siacoins
+  Payout           13.27 SPACE
   Revision Number  0
   ```
 This transaction has two coin inputs and, instead of a regular coin output, it outputs a file contract. The first input is the host putting up collateral money as a guarantee that data will not be lost, and the second input is the renter allocating money to spend on uploads, downloads, and storage. When the host fails to deliver a promise, their collateral will be voided and the host will suffer financial loss.
