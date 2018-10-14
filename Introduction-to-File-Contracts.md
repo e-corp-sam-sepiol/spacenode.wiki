@@ -1,3 +1,4 @@
+# Introduction to File Contracts
 > _`NOTE` This is a simple, short, non-technical introduction to File Contracts in Hyperspace_
 
 <p align="center">
