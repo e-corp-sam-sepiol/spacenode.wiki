@@ -32,7 +32,3 @@ The blockchain is secured by the Proof of Work algorithm Blake2b, being miners r
 * **_Fast Transfers_** - Hosts on the Hyperspace Cloud Storage network are distributed all over the world. When you download a file through the Hyperspace app, you grab different pieces of the file from different hosts simultaneously, much like BitTorrent. This allows for blazingly fast transfer speeds.
 * **_Privacy_** - All files stored on the Hyperspace Cloud Storage network are end-to-end encrypted. That means nobody, not even the hosts, can read the content unless you share your private key with them.
 > Sourced from https://hspace.app/about
-
-<p align="center">
-  <img src="https://hspace.app/assets/about_image_low_cost-c1f2eee890bf9197c98bb43883b1e14d926cab5d4adce0c47f43f2201cbf0ec3.png" height="400" />
-</p>
