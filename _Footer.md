@@ -1,1 +1,1 @@
-### [Hyperspace Github](https://github.com/HyperspaceApp)
+### [Hyperspace Github](https://github.com/HyperspaceApp) | [Join Hyperspace Discord](https://discord.gg/bsffQ76)
