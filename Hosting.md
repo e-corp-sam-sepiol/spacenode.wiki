@@ -1,4 +1,9 @@
 # Hosting
+
+<p align="center">
+  <img src="https://hspace.app/assets/icons/apple-icon-180x180-98f7234fc73c4237fc9d9f1f1700fa8f3e8ddd2dd8900ba39b1f41b9ba3c1ef7.png" />
+</p>
+
 Hosts hold data on the Hyperspace network. They get paid to perform this important task, and ultimately form the backbone of the data network called Hyperspace.
 > Sourced from https://siawiki.tech/host/hosting
 
