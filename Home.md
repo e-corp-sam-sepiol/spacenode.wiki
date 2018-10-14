@@ -20,6 +20,7 @@ SIACOIN: b3a81be78db0ab469691dd61aeaa9b738b53a8b5cb787dea309245e2ec562054dbdc07a
 |       [What is Hyperspace?](https://github.com/e-corp-sam-sepiol/spacenode/wiki/What-is-Hyperspace%3F)      |
 | [Introduction to File Contracts](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Introduction-to-File-Contracts) |
 |            [Contracts](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Contracts)           |
+| [Space Cash](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Space-Cash) |
 | [The Hyperspace Daemon](https://github.com/e-corp-sam-sepiol/spacenode/wiki/The-Hyperspace-Daemon) |
 | [Renting](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Renting) |
 | [Hosting](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Hosting) |
