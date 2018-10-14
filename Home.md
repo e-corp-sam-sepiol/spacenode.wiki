@@ -14,6 +14,9 @@
 | [Introduction to File Contracts](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Introduction-to-File-Contracts) |
 |            [Contracts](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Contracts)           |
 | [The Hyperspace Daemon](https://github.com/e-corp-sam-sepiol/spacenode/wiki/The-Hyperspace-Daemon) |
+| [Renting](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Renting) |
+| [Hosting](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Hosting) |
+| [Host Scoring](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Host-Scoring) |
 
 
 
