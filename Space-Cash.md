@@ -1,5 +1,9 @@
 # Space Cash
 
+<p align="center">
+  <img src="https://hspace.app/assets/space_cash_key_image-0ce6fe954a832632558d2e1d77047c5d3fca356ee6ef074a27a4cf56c47212bf.png" height=300 />
+</p>
+
 ## `SPACE`
 Hyperspace uses a cryptocurrency called Space Cash. Space Cash is the fuel that powers the Hyperspace Cloud Storage network. Hosts earn Space Cash by renting out storage space and renters on the storage network pay Space Cash to hosts.
 
