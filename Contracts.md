@@ -11,7 +11,7 @@ The most important part of Hyperspace storage contracts is the host collateral. 
 These contracts are also host friendly. The renter must put the money into the contract up-front. If the host stores the data for the agreed upon time, the host is guaranteed to get paid, even if the renter changes her mind about payment.
 > Sourced from https://siawiki.tech/renter/contracts
 
-### Creating Contracts 
+## Creating Contracts 
 
 Contracts are a separate type of transaction on the blockchain. This is an example of a contract being created on the blockchain: [Hyperspace Explorer](https://hyperstats.info/navigator?search=5c113e28dc4b8304618c7614ea7094927cd2c4b740e953abae2970fdf38cc808)
 
@@ -44,7 +44,7 @@ The next interesting thing about this contract is that, like most contracts on H
 So, for the duration of the contract, money is moved around inside the contract, and not on the blockchain. When the contract ends, the totals are committed to the blockchain, and that's when the renter pays and the host gets her revenue and collateral back. 
 > Sourced from https://siawiki.tech/renter/contracts
 
-### Revisions
+## Revisions
 
 File contract revisions in Hyperspace work much like payment channels in Bitcoin. All communication between a renter and a host is billed in a revision, which is essentially like a transaction that doesn't get logged in the blockchain. It allows for many transactions to be performed securely and instantly between two parties (in this case, the renter and the host) without ever needing to show the intermediate transactions to the blockchain. The only transactions that need to be shown to the blockchain are the setup transaction (which is the initial file contract) and the final revision (typically broadcast a few hours before the host performs the storage proof).
 
@@ -53,7 +53,7 @@ Each file contract revision has a revision number. If there is already a revisio
 Using this method, once a renter and a host have set up a contract with each other, they can make instantly secure transactions hundreds of times per second. A single file contract can store a virtually unlimited amount of data (trillions of terabytes), meaning the real limit of the contract is almost always defined by how much storage the host actually has.
 > Sourced from https://siawiki.tech/renter/contracts
 
-### Storage Proofs
+## Storage Proofs
 
 A few hours before the contract expires, the host will post the final revision to the file contract. Typically up to this point the on-blockchain contract will say `0 bytes`. (If the host ever goes offline, the renter will post the most recent revision, ensuring that the host is properly penalized for losing data). Once the revision has been posted, every data transaction performed between the renter and the host will be accounted for in a single small blockchain transaction.
 
