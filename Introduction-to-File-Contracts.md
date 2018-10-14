@@ -13,11 +13,13 @@ The renter establishes an allowance: a pre-paid amount of `SPACE` meant to pay s
 These hosts, as a guarantee of good intentions, locks an amount of `SPACE` in collateral. The size of the collateral is setup manually by the host, but higher collaterals ensure a higher scoring during the hosts selection process.
 
 The file contract is signed by the renter and the 50 hosts and is submitted to the blockchain.
+> Sourced from https://siawiki.tech/about/introduction_to_file_contracts
 
 ## Upload and Download 
 The renter can upload and download his files as many times as he wants while funds remain in the allowance, paying for the bandwidth and storage costs requested by the hosts at the time the contract was formed. Host pricing updates do not affect current contracts.
 
 Data transfer is done as a direct connection between the renter and his hosts (files are not included in the blockchain). Data is encrypted by the Twofish algorithm and stored with the redundancy algorithm Reed-Solomon among the hosts. Current target redundancy is 3x.
+> Sourced from https://siawiki.tech/about/introduction_to_file_contracts
 
 ## Proofs of Storage 
 During the contract, the hosts must submit Proofs of Storage to the blockchain to demonstrate:
@@ -25,9 +27,11 @@ During the contract, the hosts must submit Proofs of Storage to the blockchain t
 * They still preserve the renter's files intact  
 
 Hosts are required an uptime of 97%
+> Sourced from https://siawiki.tech/about/introduction_to_file_contracts
 
 ## File Repair 
 If during the contract duration some hosts go offline, and so the redundancy drops below a certain value, new hosts will be recruited for the contract and data will be uploaded to them.
+> Sourced from https://siawiki.tech/about/introduction_to_file_contracts
 
 ## Contract Termination
 
@@ -42,4 +46,5 @@ Depending on what happened during the contract window, there are different possi
 If the renter has enabled auto-renewal of contracts, some time before the expiration it will be auto-renewed. The renter needs to be online some time in advance to actually renew his contracts. Current pricing of hosts will be applied to the new contract, but if some hosts are not well scored anymore (because they are not offering competitive prices, for example) they will be replaced by new hosts. 
 
 If the contract is terminated without renewal, the files are deleted from the hosts immediately.
+> Sourced from https://siawiki.tech/about/introduction_to_file_contracts
 
