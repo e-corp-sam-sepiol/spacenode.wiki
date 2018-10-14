@@ -1,1 +1,0 @@
-### `Next Page` [What is Hyperspace?](https://github.com/e-corp-sam-sepiol/spacenode/wiki/What-is-Hyperspace%3F)
