@@ -1,6 +1,6 @@
 # The Hyperspace Daemon
 
-The Hyperspace daemon (called `hsd`) is a system process (or background process) that does all of the heavy lifting for Sia. The daemon downloads the blockchain, uploads files, manages redundancy, monitors hosts for uptime, to name a few of the many tasks that it performs.
+The Hyperspace daemon (called `hsd`) is a system process (or background process) that does all of the heavy lifting for Hyperspace. The daemon downloads the blockchain, uploads files, manages redundancy, monitors hosts for uptime, to name a few of the many tasks that it performs.
 
 The daemon is composed of modules, and each modules provides a set of primary functions on the network. Here is a list and description of the major modules:
 
