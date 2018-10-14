@@ -1,6 +1,10 @@
-> _NOTE This is a simple, short, non-technical introduction to File Contracts in Hyperspace_
+> _`NOTE` This is a simple, short, non-technical introduction to File Contracts in Hyperspace_
 
-File contracts are smart contracts contained within the Hyperspace’s blockchain. They enable renters to use host’s free space with a well defined set of rules that will be automatically enforced without the need of actual trust between the two sides.
+<p align="center">
+  <img src="https://hspace.app/assets/about_image_low_cost-c1f2eee890bf9197c98bb43883b1e14d926cab5d4adce0c47f43f2201cbf0ec3.png" height="400" />
+</p>
+
+**File contracts are smart contracts contained within the Hyperspace’s blockchain. They enable renters to use host’s free space with a well defined set of rules that will be automatically enforced without the need of actual trust between the two sides.**
 
 ## Contract Formation 
 
