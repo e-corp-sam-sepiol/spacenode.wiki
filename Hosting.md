@@ -1,5 +1,6 @@
 # Hosting
 Hosts hold data on the Hyperspace network. They get paid to perform this important task, and ultimately form the backbone of the data network called Hyperspace.
+> Sourced from https://siawiki.tech/host/hosting
 
 ## Responsibilities
 
@@ -66,3 +67,4 @@ discriminate on other features:
   * Anything - renters can prioritize any feature, the hosts do not always know what renters are looking for
 
 Every renter forms contracts with about 50 hosts.
+> Sourced from https://siawiki.tech/host/hosting
