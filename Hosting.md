@@ -35,6 +35,7 @@ is completed.
 
 ## Proof of Burn 
 > Proof of Burn is not yet implemented in Sia or Hyperspace currently. 
+
 Hosts are expected to burn coins to prove legitimacy.
 This is required to solve the Sybil Attack.
 Hosts ultimately are expected to burn between 0.25% and 2.5% of their
