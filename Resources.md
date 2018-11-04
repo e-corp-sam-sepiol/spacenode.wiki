@@ -15,10 +15,10 @@
 * #### [Hyperspace Hashrate | Hyperspace.Siamining / Stats ](https://hyperspace.siamining.com/stats)
 * #### [Visualizing Hyperspace Network | Hyperstats.info](https://hyperstats.info/index)
 ### Web Wallet
-[Hyperspace Web Wallet](https://hyperspacewallet.com/) | `contact` `bryan@easysia.com`
+* #### [Hyperspace Web Wallet](https://hyperspacewallet.com/) | `contact` `bryan@easysia.com`
 
 ### Frequently Asked Questions
-* ### [Hyperspace.Guide](https://hyperspace.guide/) 
+* #### [Hyperspace.Guide](https://hyperspace.guide/) 
 
 -------------
 
