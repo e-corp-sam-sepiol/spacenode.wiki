@@ -7,3 +7,4 @@
 * [Hosting](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Hosting)
 * [Host Scoring](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Host-Scoring)
 * [Security of Hosts](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Security-of-Hosts)
+* [Resources](https://github.com/e-corp-sam-sepiol/spacenode/wiki/Resources)
