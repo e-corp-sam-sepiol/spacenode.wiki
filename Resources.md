@@ -14,7 +14,8 @@
 ### Network
 * #### [Hyperspace Hashrate | Hyperspace.Siamining / Stats ](https://hyperspace.siamining.com/stats)
 * #### [Visualizing Hyperspace Network | Hyperstats.info](https://hyperstats.info/index)
-
+### Web Wallet
+[Hyperspace Web Wallet](https://hyperspacewallet.com/) | `contact` `bryan@easysia.com`
 
 ### Frequently Asked Questions
 * ### [Hyperspace.Guide](https://hyperspace.guide/) 
@@ -58,6 +59,5 @@ Version `0.2.0` - https://github.com/HyperspaceApp/Hyperspace.app/releases/tag/v
 
 -------------
 
-### Web Wallet
-[Hyperspace Web Wallet](https://hyperspacewallet.com/) | `contact` `bryan@easysia.com`
+
 
