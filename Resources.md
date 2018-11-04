@@ -16,7 +16,8 @@
 * #### [Visualizing Hyperspace Network | Hyperstats.info](https://hyperstats.info/index)
 ### Web Wallet
 * #### [Hyperspace Web Wallet](https://hyperspacewallet.com/) | `contact` `bryan@easysia.com`
-
+### Exchanges
+* #### [C-Patex](https://c-patex.com/markets/xscbtc)
 ### Frequently Asked Questions
 * #### [Hyperspace.Guide](https://hyperspace.guide/) 
 
