@@ -8,10 +8,13 @@
 
 ### Frequently Asked Questions
 
+-------------
+
 * #### How do I claim my airdrop?
 
 Hello, you can find instructions for claiming your airdrop here - https://hyperspace.guide/guides/claiming_the_airdrop
 
+-------------
 
 * #### I tried to retrieve airdropped coins but nothing was there, balance was zero.  
 
@@ -20,10 +23,21 @@ __Please try downloading version `0.1.1` Hyperspace wallet, wait for the wallet 
 Version `0.1.1` - https://github.com/HyperspaceApp/Hyperspace.app/releases/tag/0.1.1  
 Recent Version - https://github.com/HyperspaceApp/Hyperspace.app/releases
 
+-------------
+
 * #### I can't open my wallet, what is the password?
 
 Hello, the default password to a new Hyperspace wallet is the seed that was given to you during it's creation. It is a 29 word seed, if you choose to type the seed in to unlock your wallet ensure each word is spelled correctly, including the spaces between each word. I recommend using copy and paste (**CTRL+C** & **CTRL+V**) to copy the seed and use it to unlock the wallet. __Ensure you copy random text after doing this to prevent yourself from pasting your seed somewhere you don't wish to.__
 
+-------------
+
+* #### Why is my wallet missing options for renting and hosting?   
+
+Hello, are you using version `0.2.2` Hyperspace wallet? Light Wallets (**SPV**) have these options disabled, version `0.2.0` is the latest full node 
+
+Version `0.2.0` - https://github.com/HyperspaceApp/Hyperspace.app/releases/tag/v0.2.0
+
+-------------
 
 ### Web Wallet
 [Hyperspace Web Wallet](https://hyperspacewallet.com/) | `contact` `bryan@easysia.com`
