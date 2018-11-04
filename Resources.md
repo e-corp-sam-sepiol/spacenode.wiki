@@ -5,13 +5,15 @@
 ### Roadmap
 * #### [Hyperspace Trello Board](https://trello.com/b/nrzksknR/hyperspace-feature-roadmap)
 ### Social Media
-* #### [Facebook](https://www.facebook.com/HyperspaceApp/)
-* #### [Twitter](https://twitter.com/HyperspaceCloud)
-* #### [Reddit](https://www.reddit.com/r/HyperSpace/)
-* #### [Discord](https://discordapp.com/invite/bsffQ76)
-* #### [Telegram](https://t.me/HyperspaceApp)
-* #### [QQ: 903689680](https://jq.qq.com/?_wv=1027&k=5hd6ikL)
-
+* #### [Facebook](https://www.facebook.com/HyperspaceApp/)  
+* #### [Twitter](https://twitter.com/HyperspaceCloud)  
+* #### [Reddit](https://www.reddit.com/r/HyperSpace/)  
+* #### [Discord](https://discordapp.com/invite/bsffQ76)  
+* #### [Telegram](https://t.me/HyperspaceApp)  
+* #### [QQ: 903689680](https://jq.qq.com/?_wv=1027&k=5hd6ikL)  
+### Network
+* #### [Hyperspace Hashrate | Hyperspace.Siamining / Stats ](https://hyperspace.siamining.com/stats)
+* #### [Visualizing Hyperspace Network | Hyperstats.info](https://hyperstats.info/index)
 
 
 ### Frequently Asked Questions
