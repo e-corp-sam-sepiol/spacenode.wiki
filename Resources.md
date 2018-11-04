@@ -25,8 +25,18 @@
 
 * #### How do I claim my airdrop?
 
+`/airdrop @user`  
 ```
 Hello, you can find instructions for claiming your airdrop here - https://hyperspace.guide/guides/claiming_the_airdrop
+```
+
+-------------
+
+* #### What are these `-0.088` transactions being taken from my wallet?   
+
+`/defrag @user`  
+```
+Hello, it seems like you might be having an issue with defragmented transactions. Here is a link on what it is - https://hyperspace.guide/faq/hyperspace_app#defrag_transactions
 ```
 
 -------------
