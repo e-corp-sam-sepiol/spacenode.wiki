@@ -33,19 +33,6 @@ hosts promise not to leave by putting up some of their own money as
 collateral which is forfeit if the host leaves before the contract
 is completed.
 
-## Proof of Burn 
-> Proof of Burn is not yet implemented in Sia or Hyperspace currently. 
-
-Hosts are expected to burn coins to prove legitimacy.
-This is required to solve the Sybil Attack.
-Hosts ultimately are expected to burn between 0.25% and 2.5% of their
-total revenue to demonstrate legitimacy. What this ultimately means is
-that an attacker attempting to pretend to be 10 million legitimate hosts
-has to burn revenue equivalent to 25,000-250,000 legitimate hosts - it's
-extremely expensive to pretend to be a host when the proof of burn
-mechanic is being used. Renters will only feel comfortable using hosts
-that have used proof of burn to demonstrate legitimacy.
-
 ## Competition
 
 Hosts have the freedom to set their own prices. Renters then compare these
