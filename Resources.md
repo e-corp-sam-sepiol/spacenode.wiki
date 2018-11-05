@@ -14,6 +14,7 @@
 ### Network
 * #### [Hyperspace Hashrate | Hyperspace.Siamining / Stats ](https://hyperspace.siamining.com/stats)
 * #### [Hyperspace Blocks | Hyperspace.Siamining / Blocks ](https://hyperspace.siamining.com/blocks)
+* #### [Sia History of Chains | Siamining / Chains ](https://siamining.com/chains)
 * #### [Visualizing Hyperspace Network | Hyperstats.info](https://hyperstats.info/index)
 ### Web Wallet
 * #### [Hyperspace Web Wallet](https://hyperspacewallet.com/) | `contact` `bryan@easysia.com`
