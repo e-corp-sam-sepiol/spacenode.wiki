@@ -8,9 +8,9 @@ Renters pay hosts to store their data on the Hyperspace network.
 
 ## Contract Formation
 
-In order to store files on Hyperspace, renters must first form contracts with various hosts. A contract sets aside a fixed amount of `SPACE` to be spent on storing and transferring data over a fixed period. The renter pays all the `SPACE` in advance, and any unused coins are returned to them at the end of the contract period.
+In order to store files on Hyperspace, renters must first form contracts with various hosts. A contract sets aside a fixed amount of `XSC` to be spent on storing and transferring data over a fixed period. The renter pays all the `XSC` in advance, and any unused coins are returned to them at the end of the contract period.
 
-To help facilitate this process, the Hyperspace wallet allows users to set an allowance. An allowance specifies the maximum amount of `SPACE` to be spent, and the period (in blocks) in which they are spent. The client then intelligently chooses hosts and forms contracts with them such that each contract can store the same amount of data.
+To help facilitate this process, the Hyperspace wallet allows users to set an allowance. An allowance specifies the maximum amount of `XSC` to be spent, and the period (in blocks) in which they are spent. The client then intelligently chooses hosts and forms contracts with them such that each contract can store the same amount of data.
 > Sourced from https://siawiki.tech/renter/renting
 
 ## Uploading and Downloading 
