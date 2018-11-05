@@ -4,7 +4,7 @@
   <img src="https://hspace.app/assets/space_cash_key_image-0ce6fe954a832632558d2e1d77047c5d3fca356ee6ef074a27a4cf56c47212bf.png" height=300 />
 </p>
 
-## `SPACE`
+## `XSC`
 Hyperspace uses a cryptocurrency called Space Cash. Space Cash is the fuel that powers the Hyperspace Cloud Storage network. Hosts earn Space Cash by renting out storage space and renters on the storage network pay Space Cash to hosts.
 
 3 billion Space Cash was generated before the network’s public launch for a founder’s reward, 600 million was generated in the genesis block for contributors to the Sia and Hyperspace ecosystems (as Hyperspace began as a fork of the Sia codebase), and another ~3.5 billion was generated as a 10:1 airdrop to holders of Siacoins. Additional Space Cash are generated via mining block rewards. 
