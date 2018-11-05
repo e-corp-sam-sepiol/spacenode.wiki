@@ -1,7 +1,7 @@
 ## Resources
 
 ### Website
-* #### [hspace.app](https://hspace.app/en)
+* #### [Hyperspace | hspace.app](https://hspace.app/en)
 ### Roadmap
 * #### [Hyperspace Trello Board](https://trello.com/b/nrzksknR/hyperspace-feature-roadmap)
 ### Social Media
