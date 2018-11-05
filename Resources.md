@@ -6,6 +6,7 @@
 
 ### Website
 * #### [Hyperspace | hspace.app](https://hspace.app/en)
+* #### [Github](https://github.com/HyperspaceApp)
 ### Roadmap
 * #### [Hyperspace Trello Board](https://trello.com/b/nrzksknR/hyperspace-feature-roadmap)
 ### Social Media
@@ -82,7 +83,6 @@ Version `0.2.0` - https://github.com/HyperspaceApp/Hyperspace.app/releases/tag/v
 ```
 
 -------------
-
 
 <p align="center">
   <img src="https://hspace.app/assets/about_text_background-7d38b25b0fd9a50eb5eaf96564ff1718de35b9587852efe7c041f2a25e2dec5c.png" height=300 />
