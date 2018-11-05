@@ -1,5 +1,9 @@
 ## Resources
 
+<p align="left">
+  <img src="https://i.imgur.com/H2XU3IL.png" height=75 />
+</p>
+
 ### Website
 * #### [Hyperspace | hspace.app](https://hspace.app/en)
 ### Roadmap
@@ -18,7 +22,7 @@
 * #### [Visualizing Hyperspace Network | Hyperstats.info](https://hyperstats.info/index)
 ### Web Wallet
 * #### [Hyperspace Web Wallet](https://hyperspacewallet.com/) | `contact` `bryan@easysia.com`
-### Exchanges
+### Exchanges 
 * #### [C-Patex](https://c-patex.com/markets/xscbtc)
 ### Frequently Asked Questions
 * #### [Hyperspace.Guide](https://hyperspace.guide/) 
@@ -79,5 +83,9 @@ Version `0.2.0` - https://github.com/HyperspaceApp/Hyperspace.app/releases/tag/v
 
 -------------
 
+
+<p align="center">
+  <img src="https://hspace.app/assets/about_text_background-7d38b25b0fd9a50eb5eaf96564ff1718de35b9587852efe7c041f2a25e2dec5c.png" height=300 />
+</p>
 
 
