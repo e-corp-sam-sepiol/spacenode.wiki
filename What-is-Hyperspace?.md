@@ -8,6 +8,45 @@
 > Sourced from https://siawiki.tech/about/introduction_to_sia
 
 ## [Hyperspace Emerging In The Decentralized Storage Marketplace](https://thebitcoinmag.com/2922-2/2922/)
+### Origins of Hyperspace
+
+>Mark developed an interest in Sia in 2017 and made a number of code contributions to the project during that year.  He had some interest in contributing to further potential changes and with that, some ideas related to it which could potentially enable a business.
+
+>He had a couple of concerns with regard to contributing code.  Firstly, he felt that some of his ideas may not be interpreted by the Sia team as compatible.  Secondly, even in the event that they were deemed to be compatible, merging any contributed code may take an inordinately long time.
+
+>Mark explains that Nebulous – the Sia development team – has a very high standard of code and rightly so.  However, it means sometimes that merges from external contributors into their codebase are very slow.  That led to his initial thoughts about forking away from the network.
+
+>January rolled around and with that, the controversy emerged surrounding Bitmain – who launched a miner compatible with Sia with very little in the way of notice.  Nebulous had involved themselves in mining through a wholly owned subsidiary company – Obelisk.  With the launch of Bitmain’s Antminer, Obelisk machines became obsolete.  With that, the investment that had been made in developing the Obelisk miner and the revenue stream from sales and use of those machines for mining disappeared.
+
+>A debate emerged within the Sia community about whether it was necessary to fork the network to exclude Bitmain’s Antminer.  Mark felt that it seemed inevitable that Nebulous would decide to fork the network and exclude that specific ASIC miner.  Similarly, he felt that this would lead to disagreement within the Sia community – resulting in a fork away from the main project.
+
+>Given that he already had an interest in implementing changes via code contributions, it seemed logical to him that this would be the ideal opportunity to implement those changes.  If there was going to be a fork, he felt he may as well be the one to be involved in it.
+
+>Mark explains "I kind of relished this idea where we can be the Litecoin to their Bitcoin and we can do more experimental stuff as a new chain and not go as slowly perhaps.”
+
+>The team consists of Mark, a former Stanford computer science graduate and former Xaomi software engineer Wang Chao whom he knew from involvement within the Sia community.  Other than the two core developers, another person helps them out with design as needed.  Furthermore, a community is starting to develop around the project – resulting in code contributions from HyperStats and others.  The project is based out of Shanghai, China. 
+
+>As per the nature of a fork, the project has benefited from the bulk of the source-code that it inherited from the Sia network.  Whilst only a short time has passed since that fork, the project has already differentiated itself from Sia.
+
+>Mark points out that between January and July of this year, one contribution has been developed which he believes will benefit both Sia and Hyperspace.  He explains that one major reason why nobody had previously forked away from the Sia project was due to the fact that there was little in the way of open source mining pools.  Previous contributors had coded the stratum part of the open source mining pool but not the front end, not the payout code.
+
+>In terms of differences between the two projects, Hyperspace have implemented a new type of atomic swap between it and Sia.  The mechanism that facilitates this incorporates schnorr signature aggregation resulting in scriptless atomic swaps.  With an atomic swap between Bitcoin and Litecoin, It’s easy to tell that there’s an atomic swap going on.  With the atomic swap implemented by Hyperspace, it just looks like any other transaction giving it a distinct advantage in terms of privacy.
+
+>Mark explains that it brings additional advantages:
+
+>“What’s neat about that is that it’s actually a very similar technique to something that Blockstream has developed called MuSig.  This concerns schnorr signature aggregation for transactions, it’s about shrinking transaction size on the blockchain.  That is a technology that we will be forking to implement over the next couple of months”.
+
+>Hyperspace are primarily interested in implementing MuSig as it will lead to a reduction in the size of the blockchain as it grows.  Syncing a full node takes a long time and eats into disk space.  Any means that can reduce the overall size of the blockchain lessens this burden.
+
+>Another point of differentiation between Hyperspace and Sia is light node support.  Hyperspace have just finished this upgrade and it means that their lightweight spv nodes will be able to run easily on mobile.  From it’s perspective, Hyperspace feels that people want light wallets due to usability.
+
+>Newly forked projects are often more prone to security issues due to the initial size of the network.  Mark is mindful of a 51% attack.  He hopes that with the Sia fork, many ASIC miners will start to mine Hyperspace instead – thus increasing the hash rate.
+
+>He also has an interest in implementing a feature which appears on the Hyperspace roadmap (and will feature in the whitepaper) as hypernodes.  This, he explains, is inspired to some degree by the Decred project.  It implicates a hybrid model where proof of work (PoW) provides for a certain degree of security whilst proof of stake (PoS) adds an additional layer.
+
+`Source: https://thebitcoinmag.com/2922-2/2922/`
+
+---------------------
 
 Hyperspace is a trustless, decentralized platform built with the intention of allowing users to maintain control of their data. Unlike traditional cloud storage providers, the Hyperspace protocol is blind to what data is stored on it, and the design of Hyperspace contracts mean that price and duration of your storage agreement cannot change once locked in. You don't risk losing your data because a company decides it's objectionable, or because of an increase in price halfway through the storage term.
 
